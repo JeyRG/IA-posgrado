@@ -1,0 +1,28 @@
+# Dependencias
+node_modules/
+.pnp
+.pnp.js
+
+# Variables de entorno (¡NUNCA subir las claves!)
+.env
+.env.local
+.env.production
+bot/.env
+dashboard/.env.local
+
+# Build de TypeScript
+bot/dist/
+dashboard/.next/
+dashboard/out/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

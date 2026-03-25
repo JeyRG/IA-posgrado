@@ -1,0 +1,12 @@
+{
+  "event": "messages.upsert",
+  "data": {
+    "key": {
+      "remoteJid": "51999888777@s.whatsapp.net",
+      "fromMe": false
+    },
+    "message": {
+      "conversation": "Hola, tienen información sobre la maestría de software?"
+    }
+  }
+}
